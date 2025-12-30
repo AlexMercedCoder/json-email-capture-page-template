@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "title": "Offer Template: All Blocks Demo",
+    "description": "A demo showing every available block type in the extensive offer template.",
+    "favicon": "assets/icon.png"
+  },
+  "theme": {
+    "primaryColor": "#6200EE",
+    "secondaryColor": "#03DAC6",
+    "backgroundColor": "#F9F9F9",
+    "surfaceColor": "#FFFFFF",
+    "onPrimary": "#FFFFFF",
+    "onSurface": "#000000",
+    "fontFamily": "'Roboto', sans-serif"
+  },
+  "integrations": {
+    "googleFormActionUrl": "YOUR_GOOGLE_FORM_ACTION_URL_HERE",
+    "emailFieldEntryId": "entry.YOUR_ENTRY_ID_HERE",
+    "downloadUrl": "#"
+  },
+  "content": [
+    {
+      "type": "hero",
+      "headline": "The Hero Block: Your First Impression",
+      "subheadline": "Use this block to immediately state your value proposition. Background images set the mood/context.",
+      "backgroundImage": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=2070&auto=format&fit=crop"
+    },
+    {
+      "type": "countdown",
+      "headline": "The Countdown Block: Create Urgency",
+      "subtext": "Use this when you have a genuine deadline (launch, sale end) to encourage immediate action.",
+      "targetDate": "2026-12-31T23:59:59"
+    },
+    {
+      "type": "video",
+      "headline": "The Video Block: Build Trust",
+      "platform": "youtube",
+      "videoId": "dQw4w9WgXcQ",
+      "backgroundColor": "#fff"
+    },
+    {
+      "type": "logos",
+      "headline": "Trusted By Industry Leaders",
+      "images": [
+        {"url": "https://placehold.co/150x50/png?text=GOOGLE", "alt": "Google"},
+        {"url": "https://placehold.co/150x50/png?text=AMAZON", "alt": "Amazon"},
+        {"url": "https://placehold.co/150x50/png?text=NETFLIX", "alt": "Netflix"},
+        {"url": "https://placehold.co/150x50/png?text=META", "alt": "Meta"}
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        { "value": "10,000+", "label": "Downloads" },
+        { "value": "500+", "label": "Pages Built" },
+        { "value": "100%", "label": "Free & Open Source" }
+      ]
+    },
+    {
+      "type": "features",
+      "items": [
+        {
+          "icon": "settings",
+          "title": "Features Block",
+          "description": "Use this to break down complex value into digestible benefits."
+        },
+        {
+          "icon": "palette",
+          "title": "Visual Icons",
+          "description": "Icons help scanability. Use material symbols names here."
+        },
+        {
+          "icon": "grid_view",
+          "title": "Grid Layout",
+          "description": "Naturally responsive grid adjusts to screen size automatically."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "headline": "How It Works",
+      "items": [
+        { "title": "Download Template", "description": "Get the file and unzip it." },
+        { "title": "Edit Config", "description": "Customize colors, text, and images in config.json." },
+        { "title": "Deploy", "description": "Upload to GitHub Pages or Netlify." }
+      ]
+    },
+    {
+      "type": "bio",
+      "name": "The Bio Block",
+      "role": "Authority Builder",
+      "imageUrl": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=2070",
+      "imagePosition": "left",
+      "bioHtml": "<p>Use the <strong>Bio Block</strong> to introduce the creator, instructor, or founder. People buy from people. Use this space to:</p><ul><li>Establish credibility/credentials.</li><li>Tell a brief personal story.</li><li>Connect emotionally with the reader.</li></ul>",
+      "socials": [
+        { "label": "Twitter", "url": "#" },
+        { "label": "LinkedIn", "url": "#" }
+      ]
+    },
+    {
+      "type": "gallery",
+      "headline": "The Gallery Block: Show, Don't Tell",
+      "images": [
+        { "url": "https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80", "caption": "Showcase your product interface" },
+        { "url": "https://images.unsplash.com/photo-1555099962-4199c345e5dd?q=80", "caption": "Or photos of physical goods" },
+        { "url": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80", "caption": "Or happy customers/events" },
+        { "url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80", "caption": "Visuals increase engagement" }
+      ]
+    },
+    {
+      "type": "content",
+      "html": "<h2>The Content Block: Freeform Flexibility</h2><p>Sometimes you just need to write. The content block accepts raw HTML, allowing you to add standard paragraphs, lists, headers, or any other formatting you need that doesn't fit into a structured block.</p><p>Use this for:</p><ul><li>Detailed course curriculums</li><li>Origin stories</li><li>Long-form sales copy</li></ul>"
+    },
+    {
+      "type": "pricing",
+      "headline": "The Pricing Block: Clear Options",
+      "items": [
+        {
+           "plan": "Basic",
+           "price": "$49",
+           "description": "Good for starters.",
+           "features": ["Feature A", "Feature B"],
+           "buttonLabel": "Get Basic"
+        },
+        {
+           "plan": "Pro",
+           "price": "$99",
+           "description": "Best value for most.",
+           "features": ["All Basic Features", "Priority Support", "Advanced Analytics"],
+           "featured": true,
+           "buttonLabel": "Get Pro"
+        },
+        {
+           "plan": "Enterprise",
+           "price": "$299",
+           "description": "For large teams.",
+           "features": ["All Pro Features", "Dedicated Account Manager"],
+           "buttonLabel": "Contact Us"
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "headline": "The Testimonials Block: Social Proof",
+      "items": [
+        {
+          "name": "Happy Customer",
+          "role": "Verified Buyer",
+          "quote": "Never launch an offer without social proof. It's the #1 conversion booster.",
+          "avatar": "https://i.pravatar.cc/150?u=1"
+        },
+        {
+          "name": "Industry Expert",
+          "role": "Author",
+          "quote": "This template makes it easy to add credibility sections like this one.",
+          "avatar": "https://i.pravatar.cc/150?u=2"
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "headline": "The FAQ Block: Overcome Objections",
+      "items": [
+        {
+          "question": "Why include an FAQ?",
+          "answer": "To address hesitations before they prevent a sale. Common questions about refunds, access, and compatibility go here."
+        },
+        {
+          "question": "Can I have multiple FAQs?",
+          "answer": "Yes, just add more items to this list in the config."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "headline": "The CTA Block: seal the deal",
+      "text": "This is your final call to action. Remind them of the value one last time.",
+      "buttonLabel": "Download Template Now"
+    },
+    {
+      "type": "footer",
+      "text": "© 2026 The Footer Block. Standard legal links go here.",
+      "links": [
+        {"label": "Privacy Policy", "url": "#"},
+        {"label": "Terms", "url": "#"}
+      ]
+    }
+  ]
+}
